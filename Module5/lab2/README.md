@@ -32,7 +32,7 @@ make
 modinfo proc.ko
 ```
 
-[screenshots/build.png](screenshots/build.png)
+![Сборка модуля](screenshots/build.png)
 
 ## 6. Загрузка и проверка модуля
 
@@ -54,7 +54,7 @@ ls -l /proc/eltex_proc
 sudo dmesg
 ```
 
-[screenshots/load_module.png](screenshots/load_module.png)
+![Загрузка и проверка модуля](screenshots/load_module.png)
 
 ## 7. Проверка обмена данными
 
@@ -72,7 +72,7 @@ sudo cat /proc/eltex_proc
 
 Новое сообщение заменяет предыдущее, а не добавляется к нему.
 
-[screenshots/basic_exchange.png](screenshots/basic_exchange.png)
+![Проверка обмена данными](screenshots/basic_exchange.png)
 
 ## 8. Проверка ограничения размера сообщения
 
@@ -90,7 +90,7 @@ head -c 4097 /dev/zero | tr '\000' 'B' | sudo tee /proc/eltex_proc > /dev/null
 
 После неудачной записи было выполнено чтение `/proc/eltex_proc`. Предыдущее сообщение сохранилось.
 
-[screenshots/size_limit.png](screenshots/size_limit.png)
+![Проверка ограничения размера сообщения](screenshots/size_limit.png)
 
 ## 9. Выгрузка модуля
 
@@ -112,7 +112,7 @@ ls -l /proc/eltex_proc
 sudo dmesg 
 ```
 
-[screenshots/unload_module.png](screenshots/unload_module.png)
+![Выгрузка модуля](screenshots/unload_module.png)
 
 ## 10. Изменения относительно исходного примера
 
