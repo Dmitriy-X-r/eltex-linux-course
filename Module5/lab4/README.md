@@ -36,7 +36,7 @@ sudo insmod ./chardev.ko
 lsmod | grep '^chardev'
 ls -l /dev/chardev
 cat /proc/devices | grep chardev
-sudo dmesg | grep 'chardev:' | tail -n 10
+sudo dmesg | tail -5
 ```
 
 Модуль успешно загрузился, получил major number `239` и создал устройство `/dev/chardev`.
@@ -81,7 +81,7 @@ sudo rmmod chardev
 ```bash
 lsmod | grep '^chardev'
 ls -l /dev/chardev
-sudo dmesg | grep 'chardev:' | tail -n 15
+sudo dmesg | tail -5
 ```
 
 Модуль был успешно выгружен. Он исчез из списка загруженных модулей, а устройство `/dev/chardev` было удалено.
